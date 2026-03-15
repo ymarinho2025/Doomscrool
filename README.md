@@ -38,7 +38,7 @@ Certifique-se de que está usando **Python 3.9–3.12** no seu sistema. Não é 
 
 ```bash
 pip install -r requirements.txt
-'''
+```
 
 ### 3. Rode o programa
 ```bash
@@ -58,7 +58,7 @@ Tempo mínimo que o usuário deve permanecer **“olhando para baixo”** antes 
   
 ```python
 timer = 2.0
-'''
+```
 
 ### `looking_down_threshold`
 A posição mínima da íris necessária para considerar que o usuário está olhando para baixo.
